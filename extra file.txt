@@ -1,0 +1,2 @@
+git config user.email "lilharv67@gmail.com"
+git config user.name "Rahlil-r11"
