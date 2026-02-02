@@ -5,19 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-     .kotak {
-        width: 100px;
-        height: 100px;
+    section{
         display: flex;
-        gap: px;
+        gap: 10px;
+        margin-bottom: 50px;
         flex-wrap: wrap;
+    }
+    .atas{
+        background-color: blue;
+    }
+    .bawah{
+        background-color: green;
+    }
+     .kotak {
+        width: 300px;
+        height: 300px;
         background-color: #ff0000;
     }
     </style>
 </head>
 <body>
-    <div class="kotak"></div>
-    <div class="kotak"></div>
-    <div class="kotak"></div>
+    <section class="atas">
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+    </section>
+    <section class="bawah">
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+        <div class="kotak"></div>
+    </section>
 </body>
 </html>
