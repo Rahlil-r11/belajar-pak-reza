@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wrap Center Perfect</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bagi layar jadi 2 */
+.container1 {
+    flex: 1;
+    background: blue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.container2 {
+    flex:1;/* untuk menuntukan rasio */
+    background: green;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.box {
+    flex: 0 1 250px;
+    height: 150px;
+    background: crimson;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container1">
+    <div class="box">Kotak 1</div>
+    <div class="box">Kotak 2</div>
+    <div class="box">Kotak 3</div>
+</div>
+<div class="container2">
+    <div class="box">Kotak 1</div>
+    <div class="box">Kotak 2</div>
+    <div class="box">Kotak 3</div>
+</div>
+
+</body>
+</html>
